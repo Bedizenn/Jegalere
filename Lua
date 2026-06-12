@@ -1,0 +1,51 @@
+local Floors = workspace:WaitForChild("Floors")
+
+while true do
+	for floorNumber = 1, 9 do
+		local floor = Floors:FindFirstChild("Floor"..floorNumber)
+
+		if floor then
+			for _, cow in ipairs(floor:GetChildren()) do
+				if cow.Name == "Cow" then
+
+					-- Simule l'action de nourrir pendant 1,2 seconde
+					task.wait(1.2)
+
+					local fed = cow:FindFirstChild("Fed")
+					if fed then
+						fed.Value = true
+					end
+
+					print("Vache nourrie :", cow:GetFullName())
+				end
+			end
+		end
+	end
+
+	task.wait(1)
+endlocal Floors = workspace:WaitForChild("Floors")
+
+while true do
+	for floorNumber = 1, 9 do
+		local floor = Floors:FindFirstChild("Floor"..floorNumber)
+
+		if floor then
+			for _, cow in ipairs(floor:GetChildren()) do
+				if cow.Name == "Cow" then
+
+					-- Simule l'action de nourrir pendant 1,2 seconde
+					task.wait(1.2)
+
+					local fed = cow:FindFirstChild("Fed")
+					if fed then
+						fed.Value = true
+					end
+
+					print("Vache nourrie :", cow:GetFullName())
+				end
+			end
+		end
+	end
+
+	task.wait(1)
+end
